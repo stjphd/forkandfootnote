@@ -66,8 +66,9 @@ th, td { text-align: left; vertical-align: top; padding: 0.7rem 0.75rem; border-
 th { color: var(--mute); font-weight: 600; }
 
 ol.refs { padding-left: 2.4rem; }
-ol.refs li { margin: 0 0 1rem; overflow-wrap: anywhere; }
-ol.refs .coi { display: block; color: var(--mute); font-size: 1rem; margin-top: 0.25rem; }
+ul.refs { padding-left: 1.2rem; }
+.refs li { margin: 0 0 1rem; overflow-wrap: anywhere; }
+.refs .coi { display: block; color: var(--mute); font-size: 1rem; margin-top: 0.25rem; }
 .rule-list { padding-left: 1.2rem; }
 
 footer { border-top: 1px solid var(--line); padding-top: 1.25rem; padding-bottom: 2.5rem; color: var(--mute); font-size: 1rem; }
