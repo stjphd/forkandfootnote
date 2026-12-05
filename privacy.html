@@ -23,28 +23,33 @@
   </header>
   <main id="main">
 <h1>Privacy policy</h1>
-<p class="muted">Last updated December 2, 2026.</p>
+<p class="muted">Last updated December 4, 2026.</p>
 
-<p>Fork &amp; Footnote is a food diary that rates foods for the Mediterranean diet, a cholesterol-lowering diet or a low-FODMAP diet. We do not want your data. It has no account, no ads, no analytics and no tracking, and its developer runs no server. Your log stays on your own devices. Two things leave your phone, and only when you tap to send them: a meal photo you choose to check, and a food name you choose to check. Both go to Claude, an AI from Anthropic, which names the food.</p>
+<p>Fork &amp; Footnote is a food diary that rates foods for the Mediterranean diet, a cholesterol-lowering diet, DASH or the Diabetes plate, with a low-FODMAP or plant-based layer if you choose one. We do not want your data. It has no account, no ads, no analytics and no tracking, and its developer runs no server. Your log stays on your own devices. Three things leave your phone, and only when you tap to send them: the meal photos you choose to check, a food name you choose to check, and a question you ask about a diet. All three go to Claude, an AI from Anthropic, which names the food or answers the question. When you open Health news, the app downloads the latest news from this website; that request sends nothing about you.</p>
 
 <h2>What stays on your device</h2>
-<p>Your food log, recipes, settings, goals, the lab results and clinic vitals you enter, and the workouts the app reads from Apple Health all stay in the app's own storage on your device. iOS encrypts that storage while the device is locked. The developer cannot see any of it.</p>
+<p>Your food log, recipes, settings, goals, the lab results and clinic vitals you enter, and the workouts the app reads from Apple Health all stay in the app's own storage on your device. So do the height, weight, year of birth, sex and activity level you may enter in Targets for a saturated fat budget of your own, and any target from your doctor: the app works out the budget on your device and never sends these details to Claude or anyone else. iOS encrypts that storage while the device is locked. The developer cannot see any of it.</p>
 <p>Fork &amp; Footnote never syncs your data to iCloud. If you turn on iCloud Backup for your iPhone, Apple includes the app's data in your device backup, as it does for every app; you control that in the Settings app.</p>
 
 <h2>Apple Health</h2>
 <p>With your permission, Fork &amp; Footnote reads your workouts from Apple Health to show weekly exercise minutes and strength days. It reads workouts only, never writes to Apple Health, and never sends workout data to Anthropic or anyone else.</p>
 
 <h2>What leaves your device, and why</h2>
-<h3>A meal photo you check</h3>
-<p>When you tap "Check this photo," the app shrinks the photo and removes its location, time and camera details, then sends only the picture to Anthropic's Claude API, which names the foods on the plate. Nothing about you goes with it, and the app keeps no copy of the photo.</p>
+<h3>Meal photos you check</h3>
+<p>You may check up to three photos of one meal, such as the plate and a package's label, and remove any before you send them. When you tap "Check this photo" or "Check these 2 photos," the app shrinks each photo you chose and removes its location, time and camera details, then sends those pictures, and only those, to Anthropic's Claude API in one request, which names the foods in them. If you tap "Take another photo" after a check, the app sends that meal's photos again with the new one. Nothing about you goes with them, no other photo from your library is read or sent, and the app keeps no copy of any photo.</p>
 <h3>A food name you check</h3>
 <p>When no food on the app's list matches what you typed and you tap "Check with Claude," the app sends only the words you typed, at most 160 characters.</p>
+<h3>A question you ask Claude</h3>
+<p>When you tap Ask on the Ask Claude screen, the app sends the words you typed, at most 300 characters, with the diary's own rules and sources for the diet you ask about, and your last three questions and Claude's answers in that chat so a follow-up makes sense. Nothing from your log, lab results, settings, budget or details goes with it. What you type goes as you typed it, so leave out your name and other personal details. The chat stays in the app's memory only while the app is open: it is never saved on your device or synced.</p>
 <h3>How Anthropic handles them</h3>
 <p>Anthropic deletes API inputs and outputs within 30 days, except when it must keep them to enforce its Usage Policy or to comply with the law; it may keep content its safety systems flag for up to 2 years (<a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic, "How long do you store my organization's data?"</a>). Anthropic does not train its models on API inputs or outputs by default (<a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">Anthropic, "Is my data used for model training?"</a>). Anthropic's own privacy policy is at <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.</p>
 <h3>Proof that the request comes from the real app</h3>
-<p>Before the first check, Apple's App Attest service confirms that the request comes from a genuine copy of Fork &amp; Footnote. The app starts this when you open the camera or the offer to check typed words, so it is ready when you tap. It identifies the app, not you, and carries no name, account or contact details. As with any internet request, Anthropic's servers see your device's internet address.</p>
+<p>Before the first check, Apple's App Attest service confirms that the request comes from a genuine copy of Fork &amp; Footnote. The app starts this when you open the camera, the offer to check typed words or Ask Claude, so it is ready when you tap. It identifies the app, not you, and carries no name, account or contact details. As with any internet request, Anthropic's servers see your device's internet address.</p>
 <h3>A limit on checks</h3>
-<p>To keep costs fair, each device may run 20 checks with Claude in any 24 hours. The app keeps the times of recent checks, and nothing else, in the device's keychain, so reinstalling the app does not reset the limit.</p>
+<p>As a guard against misuse, each device may run 60 checks with Claude in any 24 hours; each question to Ask Claude counts as one. The app keeps the times of recent checks, and nothing else, in the device's keychain, so reinstalling the app does not reset the limit.</p>
+
+<h2>Health news</h2>
+<p>Health news, on the Targets tab, explains what new research and health guidelines mean for the diary. The app downloads it from this website only when you open Health news or pull down to refresh it, never in the background and never when the app starts. The request sends nothing about you: no account, no cookies, and nothing from your log, settings or health data. As with any web request, GitHub, which hosts this site, sees your device's internet address (see "This website" below). The app keeps the last copy on your device, so you can read it offline.</p>
 
 <h2>Sync between your own devices</h2>
 <p>If you pair your iPhone and a Mac, the two send your log directly to each other over your local network, encrypted with a key made from your pairing code. No server or iCloud sits in between.</p>

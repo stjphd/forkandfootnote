@@ -28,7 +28,7 @@
 <h2>The standard</h2>
 <ul>
   <li>Every rating rule cites clinical guidelines or systematic reviews in peer-reviewed journals. The <a href="sources.html">Sources</a> page lists them, with the same numbers the app and the doctor report use.</li>
-  <li>We build each reference from its record in PubMed, the U.S. National Library of Medicine's index, and confirm that its link resolves. We never cite from memory.</li>
+  <li>We build each reference from its record in PubMed, the U.S. National Library of Medicine's index, or, for a report PubMed does not index, from its publisher's own page, and confirm that its link resolves. We never cite from memory.</li>
   <li>When a source has a potential conflict of interest, such as industry funding, we say so beside it.</li>
   <li>A person reviews and approves every change to a rule. No rule changes on its own.</li>
 </ul>
@@ -40,10 +40,10 @@
     <tr><th scope="col">Source</th><th scope="col">Examples</th><th scope="col">What it may do in the app</th></tr>
   </thead>
   <tbody>
-    <tr><td>Clinical guidelines</td><td>American College of Cardiology and American Heart Association, European Society of Cardiology, American College of Gastroenterology, British Society of Gastroenterology, Dietary Guidelines for Americans</td><td>Set a rule or target</td></tr>
+    <tr><td>Clinical guidelines</td><td>American College of Cardiology and American Heart Association, European Society of Cardiology, American College of Gastroenterology, British Society of Gastroenterology, American Diabetes Association, Dietary Guidelines for Americans, the National Heart, Lung, and Blood Institute's DASH eating plan, the National Institute of Diabetes and Digestive and Kidney Diseases' plate method, the CDC's carb counting, and the FDA's Daily Values</td><td>Set a rule or target</td></tr>
     <tr><td>Systematic reviews in leading journals</td><td>NEJM, JAMA, The Lancet, BMJ, Circulation, Gut, Cochrane reviews</td><td>Set or change a rule</td></tr>
     <tr><td>Single studies in peer-reviewed journals indexed in MEDLINE</td><td>Randomized trials and cohort studies</td><td>Appear in our review notes; change a rule only once systematic reviews agree</td></tr>
-    <tr><td>Reference data</td><td>USDA FoodData Central; published laboratory measurements of FODMAPs in foods</td><td>Supply each food's numbers</td></tr>
+    <tr><td>Reference data</td><td>USDA FoodData Central; published laboratory measurements of FODMAPs in foods; the National Academies' Dietary Reference Intakes; FAO energy conversion factors; NIST unit definitions</td><td>Supply each food's numbers, and the equations and factors behind a personal saturated fat budget</td></tr>
     <tr><td>Institutions' public pages</td><td>Harvard T.H. Chan School of Public Health's Nutrition Source, the National Institutes of Health, the American Heart Association</td><td>Shape plain-language wording; numbers still come from the sources above</td></tr>
     <tr><td>News reports</td><td>The New York Times, NPR, STAT</td><td>Point us to a study, which we then read and grade; a news story is never a source</td></tr>
   </tbody>
@@ -54,6 +54,7 @@
 <ul>
   <li><strong>Rules:</strong> all cite guidelines or peer-reviewed studies; see <a href="sources.html">Sources</a>.</li>
   <li><strong>Each food's numbers:</strong> every food on the app's list names its sources on its food check. Amounts come from USDA FoodData Central records. FODMAP levels come from published laboratory measurements; where no one has published one, the app says so and rates the food at least moderate, never a confident green.</li>
+  <li><strong>Foods off the list:</strong> for a food Claude checks, your iPhone takes the saturated fat and alcohol from the USDA FoodData Central record that fits, from public data that come with the app, and the food's check names the record; you can choose another. Where no record fits, the check says the numbers are Claude's estimate. When the photo shows a package's Nutrition Facts label clearly, Claude reads it, and the label's values for that product come first; the check names the label and says when USDA's record for that kind of food is far from it. FODMAP levels stay Claude's estimate, labeled as such, because no public FODMAP dataset exists.</li>
   <li><strong>The December 1, 2026 audit:</strong> checking all 177 foods found 36 saturated fat values more than 15% from USDA's record and 5 FODMAP levels the measurements contradict. The app now uses the corrected values. Where USDA records disagree, it uses the higher saturated fat.</li>
   <li><strong>Daily review:</strong> each morning, an automated review searches PubMed for new guidelines and studies on the topics behind the rules and drafts any proposed change for a person to review. We plan to widen it to the other kinds of sources above.</li>
 </ul>
