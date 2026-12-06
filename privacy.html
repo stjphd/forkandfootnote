@@ -38,7 +38,7 @@
 <h3>Meal photos you check</h3>
 <p>You may check up to three photos of one meal, such as the plate and a package's label, and remove any before you send them. When you tap "Check this photo" or "Check these 2 photos," the app shrinks each photo you chose and removes its location, time and camera details, then sends those pictures, and only those, to Anthropic's Claude API in one request, which names the foods in them. If you tap "Take another photo" after a check, the app sends that meal's photos again with the new one. Nothing about you goes with them, no other photo from your library is read or sent, and the app keeps no copy of any photo.</p>
 <h3>A food name you check</h3>
-<p>When no food on the app's list matches what you typed and you tap "Check with Claude," the app sends only the words you typed, at most 160 characters.</p>
+<p>When no food on the app's list matches what you typed and you tap "Check with Claude," the app sends only the words you typed, at most 160 characters. When you tap "Check again with a stronger model" on a food Claude rated, the app sends only that food's name, the same way, to Claude Opus 5.5.</p>
 <h3>A question you ask Claude</h3>
 <p>When you tap Ask on the Ask Claude screen, the app sends the words you typed, at most 300 characters, with the diary's own rules and sources for the diet you ask about, and your last three questions and Claude's answers in that chat so a follow-up makes sense. Nothing from your log, lab results, settings, budget or details goes with it. What you type goes as you typed it, so leave out your name and other personal details. The chat stays in the app's memory only while the app is open: it is never saved on your device or synced.</p>
 <h3>How Anthropic handles them</h3>
@@ -46,7 +46,7 @@
 <h3>Proof that the request comes from the real app</h3>
 <p>Before the first check, Apple's App Attest service confirms that the request comes from a genuine copy of Fork &amp; Footnote. The app starts this when you open the camera, the offer to check typed words or Ask Claude, so it is ready when you tap. It identifies the app, not you, and carries no name, account or contact details. As with any internet request, Anthropic's servers see your device's internet address.</p>
 <h3>A limit on checks</h3>
-<p>As a guard against misuse, each device may run 60 checks with Claude in any 24 hours; each question to Ask Claude counts as one. The app keeps the times of recent checks, and nothing else, in the device's keychain, so reinstalling the app does not reset the limit.</p>
+<p>As a guard against misuse, each device may run 60 checks with Claude in any 24 hours; each question to Ask Claude counts as one, and a check with the stronger model as 10. The app keeps the times of recent checks, and nothing else, in the device's keychain, so reinstalling the app does not reset the limit.</p>
 
 <h2>Health news</h2>
 <p>Health news, on the Targets tab, explains what new research and health guidelines mean for the diary. The app downloads it from this website only when you open Health news or pull down to refresh it, never in the background and never when the app starts. The request sends nothing about you: no account, no cookies, and nothing from your log, settings or health data. As with any web request, GitHub, which hosts this site, sees your device's internet address (see "This website" below). The app keeps the last copy on your device, so you can read it offline.</p>
