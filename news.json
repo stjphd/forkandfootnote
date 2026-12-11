@@ -2,6 +2,15 @@
   "checked": "2026-12-11",
   "items": [
     {
+      "id": "2026-12-11-acc-aha-primary-prevention-guideline",
+      "date": "2026-12-11",
+      "title": "U.S. heart groups publish a new guideline on preventing heart disease and stroke",
+      "summary": "The American College of Cardiology and American Heart Association issued a final guideline on preventing heart disease and stroke. It favors eating patterns like the Mediterranean diet or DASH (Dietary Approaches to Stop Hypertension), at least 150 minutes of aerobic activity a week, and muscle-strengthening exercise at least 2 days a week. Some authors report drug or food industry ties.",
+      "forDiary": "The diary keeps its saturated fat budget of 5% to 6% of calories, set by a 2013 guideline this one retires. The new one sets no number and advises swapping saturated fat for unsaturated fats.",
+      "source": "Khera, A., Johnson, H. M., Shaw, L. J., Menon, V., Sharma, G., Alexander, K. P., Allen, N. B., Anderson, C. A. M., Baker-Smith, C. M., Billups, S. J., Blaha, M. J., Brewer, L. C., Cho, L., Ferranti, E. P., Hameed, A. B., Hess, B., Katz, S. M., Kirley, K. A., Kulshreshtha, A., . . . Wilkins, J. T. (2026). 2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA guideline on the primary prevention of cardiovascular disease: A report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. Advance online publication.",
+      "link": "https://doi.org/10.1161/CIR.0000000000001498"
+    },
+    {
       "id": "2026-12-03-hhs-steps-strength-supplement",
       "date": "2026-12-03",
       "title": "U.S. physical activity guidelines to add guidance on steps and muscle strength",
