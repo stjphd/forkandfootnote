@@ -53,6 +53,8 @@ h3 { font-size: 1.3rem; margin: 1.75rem 0 0.5rem; }
 .ruled li { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
 p, li { max-width: 40rem; }
 .lead { font-size: 1.35rem; color: var(--ink); }
+.download { display: inline-block; font-weight: 700; font-size: 1.1rem; padding: 0.7rem 1.2rem; border: 2px solid var(--ice2); border-radius: 6px; text-decoration: none; }
+.download:hover { background: var(--plane); }
 .muted { color: var(--mute); }
 
 .card { background: var(--plane); border: 1px solid var(--line); border-radius: 6px; padding: 1.25rem 1.4rem; margin: 1.5rem 0; }
