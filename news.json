@@ -2,6 +2,15 @@
   "checked": "2026-12-15",
   "items": [
     {
+      "id": "2026-12-15-ada-standards-2027",
+      "date": "2026-12-15",
+      "title": "American Diabetes Association publishes its 2027 Standards of Care in Diabetes",
+      "summary": "The American Diabetes Association released the 2027 edition of its yearly Standards of Care in Diabetes. It updates the sections on eating and activity and on blood sugar goals. Seven of the 17 members of the committee that wrote it report speaking, consulting or research ties to drug and device makers, among them Abbott, Dexcom, Insulet, Medtronic, Novo Nordisk and Sanofi.",
+      "forDiary": "No change to how the diary rates foods yet. The Diabetes plate still follows the 2026 edition while the 2027 sections are compared with it.",
+      "source": "American Diabetes Association Professional Practice Committee for Diabetes. (2027). 5. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of care in diabetes—2027. Diabetes Care, 50(Suppl. 1), S95–S143.",
+      "link": "https://doi.org/10.2337/dc27-S005"
+    },
+    {
       "id": "2026-12-11-acc-aha-primary-prevention-guideline",
       "date": "2026-12-11",
       "title": "U.S. heart groups publish a new guideline on preventing heart disease and stroke",
