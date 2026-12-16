@@ -94,8 +94,8 @@
   <tbody>
     <tr><td>Photos in which Claude named foods</td><td>500 of 500 (100.0%)</td></tr>
     <tr><td>Meal's weight within 15% of the weighed meal's</td><td>102 of 500 (20.4%)</td></tr>
-    <tr><td>Saturated fat within 15% (or 0.2 g) of the weighed meal's, for the meals whose sources cover 90% of their weight</td><td>132 of 445 (29.7%)</td></tr>
-    <tr><td>Go, Go small or Skip the same as the weighed meal's</td><td>283 of 445 (63.6%)</td></tr>
+    <tr><td>Saturated fat within 15% (or 0.2 g) of the weighed meal's, for the meals whose sources cover 90% of their weight</td><td>148 of 497 (29.8%)</td></tr>
+    <tr><td>Go, Go small or Skip the same as the weighed meal's</td><td>307 of 497 (61.8%)</td></tr>
   </tbody>
 </table>
 </div>
@@ -109,12 +109,12 @@
     <tr><th scope="col">Error</th><th scope="col">Claude Haiku 5.5, typed</th><th scope="col">Claude Opus 5.5, typed</th><th scope="col">Claude Haiku 5.5, photos</th></tr>
   </thead>
   <tbody>
-    <tr><td>Rated Go where the sourced or weighed values say Skip, in any diet setting</td><td>10 of 525 (1.9%)</td><td>4 of 175 (2.3%)</td><td>15 of 445 (3.4%)</td></tr>
+    <tr><td>Rated Go where the sourced or weighed values say Skip, in any diet setting</td><td>10 of 525 (1.9%)</td><td>4 of 175 (2.3%)</td><td>16 of 497 (3.2%)</td></tr>
     <tr><td>Counted a food measured high in FODMAPs as low in step 1 of the low-FODMAP diet</td><td>0 of 525 (0.0%)</td><td>0 of 175 (0.0%)</td><td>8 of 120 (6.7%) of the meals that held one</td></tr>
   </tbody>
 </table>
 </div>
-<p>In the first test, most of Claude Haiku 5.5's 28 typed errors came in step 1 of the low-FODMAP diet, where Claude rated a food measured high in FODMAPs, such as garlic or grapes, as low. In the December 15 test none did: the app now counts a FODMAP level only Claude estimated as at least moderate there. Claude Haiku 5.5's 10 errors and Claude Opus 5.5's 4 came from five foods: a Caesar salad and mashed potatoes made with butter and milk, which Claude placed with vegetables and potatoes, so the Mediterranean diet rated them as plant foods; pad thai, whose chicken Claude left out of its animal foods, so a pescatarian plan rated it Go; a Chicago-style hot dog, whose toppings kept it from its USDA record, so Claude's low saturated fat stood; and the sterol-fortified spread, whose entry on the app's list took its values from USDA's one sterol spread, made with fish oil, so the list rated it Skip on a vegetarian or vegan plan where Claude rated it Go. In the photo test, the same step 1 rule cut the meals that held a food measured high in FODMAPs, such as onion, garlic or cauliflower, and had every food Claude named count as low, from 42 of 120 in the first test to 8. 15 meals rated Go where the weighed meal says Skip, against 13 in the first test; in each, the foods Claude named held far less saturated fat than the weighed meal, most often the oil or butter a cafeteria cooks with, which a photo does not show. 8 of them also rated Go in the first test; in most of the rest, Claude named different foods in the same photos.</p>
+<p>In the first test, most of Claude Haiku 5.5's 28 typed errors came in step 1 of the low-FODMAP diet, where Claude rated a food measured high in FODMAPs, such as garlic or grapes, as low. In the December 15 test none did: the app now counts a FODMAP level only Claude estimated as at least moderate there. Claude Haiku 5.5's 10 errors and Claude Opus 5.5's 4 came from five foods: a Caesar salad and mashed potatoes made with butter and milk, which Claude placed with vegetables and potatoes, so the Mediterranean diet rated them as plant foods; pad thai, whose chicken Claude left out of its animal foods, so a pescatarian plan rated it Go; a Chicago-style hot dog, whose toppings kept it from its USDA record, so Claude's low saturated fat stood; and the sterol-fortified spread, whose entry on the app's list took its values from USDA's one sterol spread, made with fish oil, so the list rated it Skip on a vegetarian or vegan plan where Claude rated it Go. In the photo test, the same step 1 rule cut the meals that held a food measured high in FODMAPs, such as onion, garlic or cauliflower, and had every food Claude named count as low, from 42 of 120 in the first test to 8. 16 meals rated Go where the weighed meal says Skip, against 15 in the first test; in each, the foods Claude named held far less saturated fat than the weighed meal, most often the oil or butter a cafeteria cooks with, which a photo does not show. 11 of them also rated Go in the first test; in most of the rest, Claude named different foods in the same photos.</p>
 
 <h3>What the diary does about them</h3>
 <ul>
@@ -127,7 +127,7 @@
 </ul>
 
 <h3>The dataset</h3>
-<p>Nutrition5k comes from Google Research, where its authors work, and Google releases it under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International license</a>. The test reads its photos and weighed ingredients as they are; none of them appear in the app or on this site. Nutrition5k reports no saturated fat, so the test works out each weighed meal's saturated fat itself, from the app's list and USDA FoodData Central.</p>
+<p>Nutrition5k comes from Google Research, where its authors work, and Google releases it under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International license</a>. The test reads its photos and weighed ingredients as they are; none of them appear in the app or on this site. Nutrition5k reports no saturated fat, so the test works out each weighed meal's saturated fat itself, from a fixed table that names one USDA FoodData Central record, or the app's audited food list value, for each of the 194 ingredients in the sample, each checked by hand. The table never changes with the app: until December 15, 2026, the test asked the app's own USDA matcher which record each ingredient was, and the photo numbers above are the same photo answers held to the fixed table, which also names records for ingredients the matcher could not place, so 497 meals are scored where 445 were.</p>
 <ul class="refs">
   <li>Thames, Q., Karpur, A., Norris, W., Xia, F., Panait, L., Weyand, T., &amp; Sim, J. (2021). Nutrition5k: Towards automatic nutritional understanding of generic food. In <em>2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em> (pp. 8899–8907). IEEE. <a href="https://doi.org/10.1109/CVPR46437.2021.00879">https://doi.org/10.1109/CVPR46437.2021.00879</a></li>
 </ul>
